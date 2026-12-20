@@ -13,7 +13,7 @@ To build and understand the working of an Astable Multivibrator using electronic
 - Resistors
 - Capacitors
 - LEDs
-- Breadboard
+- Breadboards
 - Connecting wires
 - DC power supply
 
